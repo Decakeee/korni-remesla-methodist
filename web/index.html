@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="Рабочее место методиста. Сверка с утверждёнными фрагментами, подбор мастер-классов и ведомость материалов.">
+  <title>Корни ремесла · Мастерская методиста</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="runtime.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap mast-inner">
+    <div class="identity"><span class="mark" aria-hidden="true"><i></i></span><span>Корни ремесла</span></div>
+    <a class="source" href="https://github.com/Decakeee/korni-remesla-methodist">Исходный код <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main class="wrap">
+    <div class="modes" role="group" aria-label="Режим работы">
+      <button data-mode="verify" aria-pressed="true">Проверка ответа</button>
+      <button data-mode="recommend" aria-pressed="false">Подбор программы</button>
+      <button data-mode="materials" aria-pressed="false">Материалы</button>
+    </div>
+    <div class="intro"><h1 id="page-title">Проверка ответа</h1>
+      <p id="description">Сверьте ответ с методикой и посмотрите, на какие фрагменты базы опирается решение.</p></div>
+    <div class="workspace">
+      <section class="panel input-panel" aria-labelledby="input-title">
+        <h2 id="input-title">Исходные данные</h2>
+        <div id="inputs"><p role="status">Загружаем методики…</p></div>
+      </section>
+      <section class="panel output-panel" aria-labelledby="result-title">
+        <header class="panel-head"><h2 id="result-title">Результат</h2><span id="state" role="status">Загрузка</span></header>
+        <div id="output" aria-live="polite" aria-busy="true"></div>
+      </section>
+    </div>
+    <footer><span>Корни ремесла · Лаборатория методиста</span><a href="https://github.com/Decakeee/korni-remesla-methodist/blob/main/RESULTS.md">Протокол испытаний ↗</a></footer>
+  </main>
+  <noscript>Для интерактивного режима включите JavaScript или запустите модуль Python из репозитория.</noscript>
+</body></html>

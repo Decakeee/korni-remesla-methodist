@@ -1,0 +1,75 @@
+name: Проверка методиста и демонстрации
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - name: Установить инструменты проверки
+        run: python -m pip install -r requirements.txt
+      - name: Проверить стиль
+        run: |
+          python -m ruff check .
+          python -m ruff format --check .
+      - name: Выполнить тесты
+        run: python -m pytest -q
+      - name: Сверить опубликованный протокол
+        run: python main.py --check
+
+  browser:
+    name: Браузер и сборка Pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Собрать среду демонстрации
+        run: python scripts/build_pages.py
+      - name: Установить браузер для испытаний
+        run: |
+          python -m pip install -r requirements-browser.txt
+          python -m playwright install --with-deps chromium
+      - name: Проверить формы, мобильный экран и совпадение 61 расчёта в двух средах
+        run: python scripts/check_browser.py
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: dist
+
+  publish:
+    name: Опубликовать демонстрацию
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [quality, browser]
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Развернуть проверенную сборку
+        id: pages
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "sosna_rezb",
+    "title": "Резьба по сосне",
+    "tree_type": "сосна",
+    "age_min": 9,
+    "age_max": 11,
+    "duration_minutes": 60,
+    "required_tools": [
+      "нож-копировальник",
+      "молоток",
+      "стусло"
+    ],
+    "materials_calc": [
+      {
+        "name": "Заготовка из сосны",
+        "per_person": 2,
+        "unit": "шт"
+      },
+      {
+        "name": "Стружка (расход)",
+        "per_person": 1,
+        "unit": "кг"
+      }
+    ]
+  },
+  {
+    "id": "dub_pletenie",
+    "title": "Плетение из дубовых прутьев",
+    "tree_type": "дуб",
+    "age_min": 5,
+    "age_max": 7,
+    "duration_minutes": 45,
+    "required_tools": [
+      "ножницы",
+      "клеевой пистолет"
+    ],
+    "materials_calc": [
+      {
+        "name": "Дубовые прутья",
+        "per_person": 6,
+        "unit": "шт"
+      },
+      {
+        "name": "Клей ПВА",
+        "per_person": 0.5,
+        "unit": "мл"
+      }
+    ]
+  },
+  {
+    "id": "bereza_rospis",
+    "title": "Роспись бересты",
+    "tree_type": "берёза",
+    "age_min": 7,
+    "age_max": 12,
+    "duration_minutes": 90,
+    "required_tools": [],
+    "materials_calc": [
+      {
+        "name": "Лист бересты",
+        "per_person": 3,
+        "unit": "шт"
+      },
+      {
+        "name": "Акриловые краски",
+        "per_person": 1,
+        "unit": "комплект"
+      }
+    ]
+  },
+  {
+    "id": "el_mozaika",
+    "title": "Мозаика из еловой коры",
+    "tree_type": "ель",
+    "age_min": 8,
+    "age_max": 10,
+    "duration_minutes": 50,
+    "required_tools": [
+      "клей ПВА",
+      "шаблоны"
+    ],
+    "materials_calc": [
+      {
+        "name": "Кора елы (опечатка в исходнике)",
+        "per_person": 4,
+        "unit": "шт"
+      }
+    ]
+  },
+  {
+    "id": "lipa_vypilovka",
+    "title": "Выпиловка по липе",
+    "tree_type": "липа",
+    "age_min": 10,
+    "age_max": 12,
+    "duration_minutes": 75,
+    "required_tools": [
+      "лобзик",
+      "наждачная бумага"
+    ],
+    "materials_calc": null
+  }
+]

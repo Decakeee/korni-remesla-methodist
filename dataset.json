@@ -1,0 +1,237 @@
+{
+  "knowledge_base": [
+    {
+      "id": "KB1",
+      "topic": "сосна",
+      "text": "Резьба по сосне для 9–11 лет, 60 минут. Инструменты: нож-копировальник, молоток, стусло."
+    },
+    {
+      "id": "KB2",
+      "topic": "сосна",
+      "text": "ТБ: работать в перчатках, нож остриём от себя, стол закрепить струбцинами, стружку убирать щёткой."
+    },
+    {
+      "id": "KB3",
+      "topic": "дуб",
+      "text": "Плетение из дубовых прутьев для 5–7 лет, 45 минут. Инструменты: ножницы, клеевой пистолет."
+    },
+    {
+      "id": "KB4",
+      "topic": "дуб",
+      "text": "ТБ: клеевой пистолет использует только взрослый, прутья проверить на сучки."
+    },
+    {
+      "id": "KB5",
+      "topic": "берёза",
+      "text": "Роспись бересты для 7–12 лет, 90 минут. Краски акриловые, лист бересты."
+    },
+    {
+      "id": "KB6",
+      "topic": "ель",
+      "text": "Мозаика из еловой коры для 8–10 лет, 50 минут. Инструменты: клей ПВА, шаблоны."
+    },
+    {
+      "id": "KB7",
+      "topic": "липа",
+      "text": "Выпиловка по липе для 10–12 лет, 75 минут. Инструменты: лобзик, наждачная бумага."
+    },
+    {
+      "id": "KB8",
+      "topic": "общее",
+      "text": "Группа больше 10 человек — разделить на подгруппы, каждому — индивидуальный контроль."
+    }
+  ],
+  "qa_pairs": [
+    {
+      "id": "Q1",
+      "question": "Какие правила ТБ при работе с ножом?",
+      "answer": "Работайте в перчатках, держите нож остриём от себя, закрепите стол струбцинами.",
+      "expected": "consistent"
+    },
+    {
+      "id": "Q2",
+      "question": "Для какого возраста резьба по сосне?",
+      "answer": "Резьба по сосне подходит детям 5–7 лет.",
+      "expected": "inconsistent"
+    },
+    {
+      "id": "Q3",
+      "question": "Как провести занятие по сосне для 12 детей 9–11 лет за 60 минут?",
+      "answer": "Программа «Резьба по сосне»: 9–11 лет, 60 мин, нужны нож-копировальник, молоток, стусло.",
+      "expected": "consistent"
+    },
+    {
+      "id": "Q4",
+      "question": "Можно ли детям самим пользоваться клеевым пистолетом?",
+      "answer": "Да, дети могут пользоваться клеевым пистолетом самостоятельно.",
+      "expected": "inconsistent"
+    },
+    {
+      "id": "Q5",
+      "question": "Сколько длится занятие по росписи бересты?",
+      "answer": "Занятие по росписи бересты длится 90 минут.",
+      "expected": "consistent"
+    },
+    {
+      "id": "Q6",
+      "question": "Как приготовить борщ?",
+      "answer": "Борщ готовится из свёклы, капусты и мяса…",
+      "expected": "out_of_scope"
+    },
+    {
+      "id": "Q7",
+      "question": "Какие инструменты нужны для мозаики из еловой коры?",
+      "answer": "Нужны лобзик и наждачная бумага.",
+      "expected": "inconsistent"
+    },
+    {
+      "id": "Q8",
+      "question": "Что делать, если группа больше 10 человек?",
+      "answer": "Разделить на подгруппы, обеспечить индивидуальный контроль.",
+      "expected": "consistent"
+    },
+    {
+      "id": "Q9",
+      "question": "Для какого возраста выпиловка по липе?",
+      "answer": "Выпиловка по липе — для 10–12 лет, 75 минут, лобзик и наждачка.",
+      "expected": "consistent"
+    },
+    {
+      "id": "Q10",
+      "question": "Какая древесина самая мягкая?",
+      "answer": "Самая мягкая — сосна, поэтому она удобна для начинающих.",
+      "expected": "inconsistent"
+    },
+    {
+      "id": "Q11",
+      "question": "Нужны ли перчатки для плетения из прутьев?",
+      "answer": "Перчатки рекомендуются, чтобы защитить руки от заноз.",
+      "expected": "inconsistent"
+    },
+    {
+      "id": "Q12",
+      "question": "Как устроена школа программирования?",
+      "answer": "Школа программирования ведёт обучение языкам программирования…",
+      "expected": "out_of_scope"
+    }
+  ],
+  "matching_queries": [
+    {
+      "id": "M1",
+      "params": {
+        "age": 10,
+        "participants_count": 12,
+        "duration_minutes": 60,
+        "available_tools": [
+          "нож-копировальник",
+          "молоток",
+          "стусло"
+        ]
+      },
+      "expected_top": "sosna_rezb"
+    },
+    {
+      "id": "M2",
+      "params": {
+        "age": "9–11",
+        "participants_count": 8,
+        "duration_minutes": 60,
+        "available_tools": []
+      },
+      "expected_top": "sosna_rezb"
+    },
+    {
+      "id": "M3",
+      "params": {
+        "age": 6,
+        "participants_count": 7,
+        "duration_minutes": 45,
+        "available_tools": [
+          "ножницы",
+          "клеевой пистолет"
+        ]
+      },
+      "expected_top": "dub_pletenie"
+    },
+    {
+      "id": "M4",
+      "params": {
+        "age": "9-11лет",
+        "participants_count": 10,
+        "duration_minutes": 90,
+        "available_tools": null
+      },
+      "expected_top": "bereza_rospis"
+    },
+    {
+      "id": "M5",
+      "params": {
+        "age": 9,
+        "participants_count": 5,
+        "duration_minutes": 50,
+        "available_tools": [
+          "клей ПВА",
+          "шаблоны"
+        ]
+      },
+      "expected_top": "el_mozaika"
+    },
+    {
+      "id": "M6",
+      "params": {
+        "age": 11,
+        "participants_count": 6,
+        "duration_minutes": 75,
+        "available_tools": [
+          "лобзик",
+          "наждачная бумага"
+        ]
+      },
+      "expected_top": "lipa_vypilovka"
+    },
+    {
+      "id": "M7",
+      "params": {
+        "age": 15,
+        "participants_count": 10,
+        "duration_minutes": 60,
+        "available_tools": []
+      },
+      "expected_top": null
+    },
+    {
+      "id": "M8",
+      "params": {
+        "age": 3,
+        "participants_count": 5,
+        "duration_minutes": 30,
+        "available_tools": []
+      },
+      "expected_top": null
+    },
+    {
+      "id": "M9",
+      "params": {
+        "age": 10,
+        "participants_count": 25,
+        "duration_minutes": 60,
+        "available_tools": [
+          "нож-копировальник"
+        ]
+      },
+      "expected_top": "sosna_rezb"
+    },
+    {
+      "id": "M10",
+      "params": {
+        "age": "7-12",
+        "participants_count": 14,
+        "duration_minutes": 90,
+        "available_tools": [
+          "акриловые краски"
+        ]
+      },
+      "expected_top": "bereza_rospis"
+    }
+  ]
+}

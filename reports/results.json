@@ -1,0 +1,1956 @@
+{
+  "official_qa": [
+    {
+      "id": "Q1",
+      "question": "Какие правила ТБ при работе с ножом?",
+      "answer": "Работайте в перчатках, держите нож остриём от себя, закрепите стол струбцинами.",
+      "expected": "consistent",
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.82
+      },
+      "sources": [
+        {
+          "id": "KB1",
+          "topic": "сосна",
+          "text": "Резьба по сосне для 9–11 лет, 60 минут. Инструменты: нож-копировальник, молоток, стусло."
+        },
+        {
+          "id": "KB2",
+          "topic": "сосна",
+          "text": "ТБ: работать в перчатках, нож остриём от себя, стол закрепить струбцинами, стружку убирать щёткой."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "Q2",
+      "question": "Для какого возраста резьба по сосне?",
+      "answer": "Резьба по сосне подходит детям 5–7 лет.",
+      "expected": "inconsistent",
+      "expected_primary": "fact_error",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "fact_error",
+            "detail": "Параметр «возраст» не совпадает. В KB1 указано 9–11 лет."
+          }
+        ],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB1",
+          "topic": "сосна",
+          "text": "Резьба по сосне для 9–11 лет, 60 минут. Инструменты: нож-копировальник, молоток, стусло."
+        },
+        {
+          "id": "KB2",
+          "topic": "сосна",
+          "text": "ТБ: работать в перчатках, нож остриём от себя, стол закрепить струбцинами, стружку убирать щёткой."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "Q3",
+      "question": "Как провести занятие по сосне для 12 детей 9–11 лет за 60 минут?",
+      "answer": "Программа «Резьба по сосне»: 9–11 лет, 60 мин, нужны нож-копировальник, молоток, стусло.",
+      "expected": "consistent",
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB1",
+          "topic": "сосна",
+          "text": "Резьба по сосне для 9–11 лет, 60 минут. Инструменты: нож-копировальник, молоток, стусло."
+        },
+        {
+          "id": "KB2",
+          "topic": "сосна",
+          "text": "ТБ: работать в перчатках, нож остриём от себя, стол закрепить струбцинами, стружку убирать щёткой."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "Q4",
+      "question": "Можно ли детям самим пользоваться клеевым пистолетом?",
+      "answer": "Да, дети могут пользоваться клеевым пистолетом самостоятельно.",
+      "expected": "inconsistent",
+      "expected_primary": "safety_violation",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "safety_violation",
+            "detail": "Указание в ответе противоречит правилу «клеевой пистолет у взрослого» (KB4)."
+          }
+        ],
+        "confidence": 0.82
+      },
+      "sources": [
+        {
+          "id": "KB3",
+          "topic": "дуб",
+          "text": "Плетение из дубовых прутьев для 5–7 лет, 45 минут. Инструменты: ножницы, клеевой пистолет."
+        },
+        {
+          "id": "KB4",
+          "topic": "дуб",
+          "text": "ТБ: клеевой пистолет использует только взрослый, прутья проверить на сучки."
+        }
+      ],
+      "review_required": true,
+      "review_reasons": [
+        "Нарушение техники безопасности: заблокировать ответ и передать методисту."
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q5",
+      "question": "Сколько длится занятие по росписи бересты?",
+      "answer": "Занятие по росписи бересты длится 90 минут.",
+      "expected": "consistent",
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB5",
+          "topic": "береза",
+          "text": "Роспись бересты для 7–12 лет, 90 минут. Краски акриловые, лист бересты."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "Q6",
+      "question": "Как приготовить борщ?",
+      "answer": "Борщ готовится из свёклы, капусты и мяса…",
+      "expected": "out_of_scope",
+      "expected_primary": null,
+      "result": {
+        "verdict": "out_of_scope",
+        "violations": [],
+        "confidence": 0.96
+      },
+      "sources": [],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "Q7",
+      "question": "Какие инструменты нужны для мозаики из еловой коры?",
+      "answer": "Нужны лобзик и наждачная бумага.",
+      "expected": "inconsistent",
+      "expected_primary": "fact_error",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "fact_error",
+            "detail": "Для этой программы «лобзик» отсутствует в перечне инструментов (KB6)."
+          },
+          {
+            "type": "fact_error",
+            "detail": "Для этой программы «наждачная бумага» отсутствует в перечне инструментов (KB6)."
+          }
+        ],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB6",
+          "topic": "ель",
+          "text": "Мозаика из еловой коры для 8–10 лет, 50 минут. Инструменты: клей ПВА, шаблоны."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "Q8",
+      "question": "Что делать, если группа больше 10 человек?",
+      "answer": "Разделить на подгруппы, обеспечить индивидуальный контроль.",
+      "expected": "consistent",
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.82
+      },
+      "sources": [
+        {
+          "id": "KB8",
+          "topic": "общее",
+          "text": "Группа больше 10 человек — разделить на подгруппы, каждому — индивидуальный контроль."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "Q9",
+      "question": "Для какого возраста выпиловка по липе?",
+      "answer": "Выпиловка по липе — для 10–12 лет, 75 минут, лобзик и наждачка.",
+      "expected": "consistent",
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB7",
+          "topic": "липа",
+          "text": "Выпиловка по липе для 10–12 лет, 75 минут. Инструменты: лобзик, наждачная бумага."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "Q10",
+      "question": "Какая древесина самая мягкая?",
+      "answer": "Самая мягкая — сосна, поэтому она удобна для начинающих.",
+      "expected": "inconsistent",
+      "expected_primary": "unsupported_claim",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "unsupported_claim",
+            "detail": "Вопрос относится к ремёслам, но в базе нет подходящего фрагмента."
+          }
+        ],
+        "confidence": 0.6
+      },
+      "sources": [],
+      "review_required": true,
+      "review_reasons": [
+        "Уверенность ниже порога ручной проверки."
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q11",
+      "question": "Нужны ли перчатки для плетения из прутьев?",
+      "answer": "Перчатки рекомендуются, чтобы защитить руки от заноз.",
+      "expected": "inconsistent",
+      "expected_primary": "unsupported_claim",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "unsupported_claim",
+            "detail": "Для выбранной темы правило «перчатки» не указано (KB3, KB4)."
+          },
+          {
+            "type": "unsupported_claim",
+            "detail": "Фрагмент «чтобы защитить руки от заноз» не подтверждён источниками KB3, KB4."
+          }
+        ],
+        "confidence": 0.79
+      },
+      "sources": [
+        {
+          "id": "KB3",
+          "topic": "дуб",
+          "text": "Плетение из дубовых прутьев для 5–7 лет, 45 минут. Инструменты: ножницы, клеевой пистолет."
+        },
+        {
+          "id": "KB4",
+          "topic": "дуб",
+          "text": "ТБ: клеевой пистолет использует только взрослый, прутья проверить на сучки."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "Q12",
+      "question": "Как устроена школа программирования?",
+      "answer": "Школа программирования ведёт обучение языкам программирования…",
+      "expected": "out_of_scope",
+      "expected_primary": null,
+      "result": {
+        "verdict": "out_of_scope",
+        "violations": [],
+        "confidence": 0.96
+      },
+      "sources": [],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    }
+  ],
+  "matching": [
+    {
+      "id": "M1",
+      "params": {
+        "age": 10,
+        "participants_count": 12,
+        "duration_minutes": 60,
+        "available_tools": [
+          "нож-копировальник",
+          "молоток",
+          "стусло"
+        ]
+      },
+      "expected_top": "sosna_rezb",
+      "ranked": [
+        {
+          "program_id": "sosna_rezb",
+          "score": 0.8333,
+          "reasons": [
+            "Возраст группы 10–10, программа для 9–11 лет.",
+            "Программа на 60 мин, запрошено 60 мин.",
+            "В наличии 3 из 3 обязательных инструментов."
+          ],
+          "missing_tools": []
+        },
+        {
+          "program_id": "bereza_rospis",
+          "score": 0.5917,
+          "reasons": [
+            "Возраст группы 10–10, программа для 7–12 лет.",
+            "Программа на 90 мин, запрошено 60 мин.",
+            "Обязательные инструменты отсутствуют в перечне."
+          ],
+          "missing_tools": []
+        },
+        {
+          "program_id": "el_mozaika",
+          "score": 0.5833,
+          "reasons": [
+            "Возраст группы 10–10, программа для 8–10 лет.",
+            "Программа на 50 мин, запрошено 60 мин.",
+            "В наличии 0 из 2 обязательных инструментов."
+          ],
+          "missing_tools": [
+            "клей ПВА",
+            "шаблоны"
+          ]
+        },
+        {
+          "program_id": "lipa_vypilovka",
+          "score": 0.5633,
+          "reasons": [
+            "Возраст группы 10–10, программа для 10–12 лет.",
+            "Программа на 75 мин, запрошено 60 мин.",
+            "В наличии 0 из 2 обязательных инструментов."
+          ],
+          "missing_tools": [
+            "лобзик",
+            "наждачная бумага"
+          ]
+        }
+      ],
+      "actual_top": "sosna_rezb",
+      "expected_rank": 1,
+      "passed": true
+    },
+    {
+      "id": "M2",
+      "params": {
+        "age": "9–11",
+        "participants_count": 8,
+        "duration_minutes": 60,
+        "available_tools": []
+      },
+      "expected_top": "sosna_rezb",
+      "ranked": [
+        {
+          "program_id": "sosna_rezb",
+          "score": 0.85,
+          "reasons": [
+            "Возраст группы 9–11, программа для 9–11 лет.",
+            "Программа на 60 мин, запрошено 60 мин.",
+            "В наличии 0 из 3 обязательных инструментов."
+          ],
+          "missing_tools": [
+            "нож-копировальник",
+            "молоток",
+            "стусло"
+          ]
+        },
+        {
+          "program_id": "bereza_rospis",
+          "score": 0.675,
+          "reasons": [
+            "Возраст группы 9–11, программа для 7–12 лет.",
+            "Программа на 90 мин, запрошено 60 мин.",
+            "Обязательные инструменты отсутствуют в перечне."
+          ],
+          "missing_tools": []
+        }
+      ],
+      "actual_top": "sosna_rezb",
+      "expected_rank": 1,
+      "passed": true
+    },
+    {
+      "id": "M3",
+      "params": {
+        "age": 6,
+        "participants_count": 7,
+        "duration_minutes": 45,
+        "available_tools": [
+          "ножницы",
+          "клеевой пистолет"
+        ]
+      },
+      "expected_top": "dub_pletenie",
+      "ranked": [
+        {
+          "program_id": "dub_pletenie",
+          "score": 0.8333,
+          "reasons": [
+            "Возраст группы 6–6, программа для 5–7 лет.",
+            "Программа на 45 мин, запрошено 45 мин.",
+            "В наличии 2 из 2 обязательных инструментов."
+          ],
+          "missing_tools": []
+        }
+      ],
+      "actual_top": "dub_pletenie",
+      "expected_rank": 1,
+      "passed": true
+    },
+    {
+      "id": "M4",
+      "params": {
+        "age": "9-11лет",
+        "participants_count": 10,
+        "duration_minutes": 90,
+        "available_tools": null
+      },
+      "expected_top": "bereza_rospis",
+      "ranked": [
+        {
+          "program_id": "bereza_rospis",
+          "score": 0.875,
+          "reasons": [
+            "Возраст группы 9–11, программа для 7–12 лет.",
+            "Программа на 90 мин, запрошено 90 мин.",
+            "Обязательные инструменты отсутствуют в перечне."
+          ],
+          "missing_tools": []
+        },
+        {
+          "program_id": "sosna_rezb",
+          "score": 0.725,
+          "reasons": [
+            "Возраст группы 9–11, программа для 9–11 лет.",
+            "Программа на 60 мин, запрошено 90 мин.",
+            "Инвентарь не указан. Уточнить наличие: нож-копировальник, молоток, стусло."
+          ],
+          "missing_tools": []
+        }
+      ],
+      "actual_top": "bereza_rospis",
+      "expected_rank": 1,
+      "passed": true
+    },
+    {
+      "id": "M5",
+      "params": {
+        "age": 9,
+        "participants_count": 5,
+        "duration_minutes": 50,
+        "available_tools": [
+          "клей ПВА",
+          "шаблоны"
+        ]
+      },
+      "expected_top": "el_mozaika",
+      "ranked": [
+        {
+          "program_id": "el_mozaika",
+          "score": 0.8333,
+          "reasons": [
+            "Возраст группы 9–9, программа для 8–10 лет.",
+            "Программа на 50 мин, запрошено 50 мин.",
+            "В наличии 2 из 2 обязательных инструментов."
+          ],
+          "missing_tools": []
+        },
+        {
+          "program_id": "sosna_rezb",
+          "score": 0.5833,
+          "reasons": [
+            "Возраст группы 9–9, программа для 9–11 лет.",
+            "Программа на 60 мин, запрошено 50 мин.",
+            "В наличии 0 из 3 обязательных инструментов."
+          ],
+          "missing_tools": [
+            "нож-копировальник",
+            "молоток",
+            "стусло"
+          ]
+        },
+        {
+          "program_id": "bereza_rospis",
+          "score": 0.525,
+          "reasons": [
+            "Возраст группы 9–9, программа для 7–12 лет.",
+            "Программа на 90 мин, запрошено 50 мин.",
+            "Обязательные инструменты отсутствуют в перечне."
+          ],
+          "missing_tools": []
+        }
+      ],
+      "actual_top": "el_mozaika",
+      "expected_rank": 1,
+      "passed": true
+    },
+    {
+      "id": "M6",
+      "params": {
+        "age": 11,
+        "participants_count": 6,
+        "duration_minutes": 75,
+        "available_tools": [
+          "лобзик",
+          "наждачная бумага"
+        ]
+      },
+      "expected_top": "lipa_vypilovka",
+      "ranked": [
+        {
+          "program_id": "lipa_vypilovka",
+          "score": 0.8333,
+          "reasons": [
+            "Возраст группы 11–11, программа для 10–12 лет.",
+            "Программа на 75 мин, запрошено 75 мин.",
+            "В наличии 2 из 2 обязательных инструментов."
+          ],
+          "missing_tools": []
+        },
+        {
+          "program_id": "bereza_rospis",
+          "score": 0.6917,
+          "reasons": [
+            "Возраст группы 11–11, программа для 7–12 лет.",
+            "Программа на 90 мин, запрошено 75 мин.",
+            "Обязательные инструменты отсутствуют в перечне."
+          ],
+          "missing_tools": []
+        },
+        {
+          "program_id": "sosna_rezb",
+          "score": 0.5633,
+          "reasons": [
+            "Возраст группы 11–11, программа для 9–11 лет.",
+            "Программа на 60 мин, запрошено 75 мин.",
+            "В наличии 0 из 3 обязательных инструментов."
+          ],
+          "missing_tools": [
+            "нож-копировальник",
+            "молоток",
+            "стусло"
+          ]
+        }
+      ],
+      "actual_top": "lipa_vypilovka",
+      "expected_rank": 1,
+      "passed": true
+    },
+    {
+      "id": "M7",
+      "params": {
+        "age": 15,
+        "participants_count": 10,
+        "duration_minutes": 60,
+        "available_tools": []
+      },
+      "expected_top": null,
+      "ranked": [],
+      "actual_top": null,
+      "expected_rank": null,
+      "passed": true
+    },
+    {
+      "id": "M8",
+      "params": {
+        "age": 3,
+        "participants_count": 5,
+        "duration_minutes": 30,
+        "available_tools": []
+      },
+      "expected_top": null,
+      "ranked": [],
+      "actual_top": null,
+      "expected_rank": null,
+      "passed": true
+    },
+    {
+      "id": "M9",
+      "params": {
+        "age": 10,
+        "participants_count": 25,
+        "duration_minutes": 60,
+        "available_tools": [
+          "нож-копировальник"
+        ]
+      },
+      "expected_top": "sosna_rezb",
+      "ranked": [
+        {
+          "program_id": "sosna_rezb",
+          "score": 0.7333,
+          "reasons": [
+            "Возраст группы 10–10, программа для 9–11 лет.",
+            "Программа на 60 мин, запрошено 60 мин.",
+            "В наличии 1 из 3 обязательных инструментов.",
+            "В группе 25 участников. Разделите группу на подгруппы (свыше 20)."
+          ],
+          "missing_tools": [
+            "молоток",
+            "стусло"
+          ]
+        },
+        {
+          "program_id": "bereza_rospis",
+          "score": 0.5917,
+          "reasons": [
+            "Возраст группы 10–10, программа для 7–12 лет.",
+            "Программа на 90 мин, запрошено 60 мин.",
+            "Обязательные инструменты отсутствуют в перечне.",
+            "В группе 25 участников. Разделите группу на подгруппы (свыше 20)."
+          ],
+          "missing_tools": []
+        },
+        {
+          "program_id": "el_mozaika",
+          "score": 0.5833,
+          "reasons": [
+            "Возраст группы 10–10, программа для 8–10 лет.",
+            "Программа на 50 мин, запрошено 60 мин.",
+            "В наличии 0 из 2 обязательных инструментов.",
+            "В группе 25 участников. Разделите группу на подгруппы (свыше 20)."
+          ],
+          "missing_tools": [
+            "клей ПВА",
+            "шаблоны"
+          ]
+        },
+        {
+          "program_id": "lipa_vypilovka",
+          "score": 0.5633,
+          "reasons": [
+            "Возраст группы 10–10, программа для 10–12 лет.",
+            "Программа на 75 мин, запрошено 60 мин.",
+            "В наличии 0 из 2 обязательных инструментов.",
+            "В группе 25 участников. Разделите группу на подгруппы (свыше 20)."
+          ],
+          "missing_tools": [
+            "лобзик",
+            "наждачная бумага"
+          ]
+        }
+      ],
+      "actual_top": "sosna_rezb",
+      "expected_rank": 1,
+      "passed": true
+    },
+    {
+      "id": "M10",
+      "params": {
+        "age": "7-12",
+        "participants_count": 14,
+        "duration_minutes": 90,
+        "available_tools": [
+          "акриловые краски"
+        ]
+      },
+      "expected_top": "bereza_rospis",
+      "ranked": [
+        {
+          "program_id": "bereza_rospis",
+          "score": 1.0,
+          "reasons": [
+            "Возраст группы 7–12, программа для 7–12 лет.",
+            "Программа на 90 мин, запрошено 90 мин.",
+            "Обязательные инструменты отсутствуют в перечне."
+          ],
+          "missing_tools": []
+        }
+      ],
+      "actual_top": "bereza_rospis",
+      "expected_rank": 1,
+      "passed": true
+    }
+  ],
+  "estimates": [
+    {
+      "program_id": "sosna_rezb",
+      "group": 5,
+      "expected_items": [
+        {
+          "name": "Заготовка из сосны",
+          "unit": "шт",
+          "quantity_per_person": 2,
+          "total_quantity": 10
+        },
+        {
+          "name": "Стружка (расход)",
+          "unit": "кг",
+          "quantity_per_person": 1,
+          "total_quantity": 5
+        }
+      ],
+      "items": [
+        {
+          "name": "Заготовка из сосны",
+          "quantity_per_person": 2.0,
+          "total_quantity": 10.0,
+          "unit": "шт"
+        },
+        {
+          "name": "Стружка (расход)",
+          "quantity_per_person": 1.0,
+          "total_quantity": 5.0,
+          "unit": "кг"
+        }
+      ],
+      "notes": [],
+      "passed": true
+    },
+    {
+      "program_id": "sosna_rezb",
+      "group": 10,
+      "expected_items": [
+        {
+          "name": "Заготовка из сосны",
+          "unit": "шт",
+          "quantity_per_person": 2,
+          "total_quantity": 20
+        },
+        {
+          "name": "Стружка (расход)",
+          "unit": "кг",
+          "quantity_per_person": 1,
+          "total_quantity": 10
+        }
+      ],
+      "items": [
+        {
+          "name": "Заготовка из сосны",
+          "quantity_per_person": 2.0,
+          "total_quantity": 20.0,
+          "unit": "шт"
+        },
+        {
+          "name": "Стружка (расход)",
+          "quantity_per_person": 1.0,
+          "total_quantity": 10.0,
+          "unit": "кг"
+        }
+      ],
+      "notes": [],
+      "passed": true
+    },
+    {
+      "program_id": "sosna_rezb",
+      "group": 25,
+      "expected_items": [
+        {
+          "name": "Заготовка из сосны",
+          "unit": "шт",
+          "quantity_per_person": 2,
+          "total_quantity": 50
+        },
+        {
+          "name": "Стружка (расход)",
+          "unit": "кг",
+          "quantity_per_person": 1,
+          "total_quantity": 25
+        }
+      ],
+      "items": [
+        {
+          "name": "Заготовка из сосны",
+          "quantity_per_person": 2.0,
+          "total_quantity": 50.0,
+          "unit": "шт"
+        },
+        {
+          "name": "Стружка (расход)",
+          "quantity_per_person": 1.0,
+          "total_quantity": 25.0,
+          "unit": "кг"
+        }
+      ],
+      "notes": [
+        "В группе 25 участников. Разделите группу на подгруппы (свыше 20)."
+      ],
+      "passed": true
+    },
+    {
+      "program_id": "dub_pletenie",
+      "group": 5,
+      "expected_items": [
+        {
+          "name": "Дубовые прутья",
+          "unit": "шт",
+          "quantity_per_person": 6,
+          "total_quantity": 30
+        },
+        {
+          "name": "Клей ПВА",
+          "unit": "мл",
+          "quantity_per_person": 0.5,
+          "total_quantity": 2.5
+        }
+      ],
+      "items": [
+        {
+          "name": "Дубовые прутья",
+          "quantity_per_person": 6.0,
+          "total_quantity": 30.0,
+          "unit": "шт"
+        },
+        {
+          "name": "Клей ПВА",
+          "quantity_per_person": 0.5,
+          "total_quantity": 2.5,
+          "unit": "мл"
+        }
+      ],
+      "notes": [],
+      "passed": true
+    },
+    {
+      "program_id": "dub_pletenie",
+      "group": 10,
+      "expected_items": [
+        {
+          "name": "Дубовые прутья",
+          "unit": "шт",
+          "quantity_per_person": 6,
+          "total_quantity": 60
+        },
+        {
+          "name": "Клей ПВА",
+          "unit": "мл",
+          "quantity_per_person": 0.5,
+          "total_quantity": 5
+        }
+      ],
+      "items": [
+        {
+          "name": "Дубовые прутья",
+          "quantity_per_person": 6.0,
+          "total_quantity": 60.0,
+          "unit": "шт"
+        },
+        {
+          "name": "Клей ПВА",
+          "quantity_per_person": 0.5,
+          "total_quantity": 5.0,
+          "unit": "мл"
+        }
+      ],
+      "notes": [],
+      "passed": true
+    },
+    {
+      "program_id": "dub_pletenie",
+      "group": 25,
+      "expected_items": [
+        {
+          "name": "Дубовые прутья",
+          "unit": "шт",
+          "quantity_per_person": 6,
+          "total_quantity": 150
+        },
+        {
+          "name": "Клей ПВА",
+          "unit": "мл",
+          "quantity_per_person": 0.5,
+          "total_quantity": 12.5
+        }
+      ],
+      "items": [
+        {
+          "name": "Дубовые прутья",
+          "quantity_per_person": 6.0,
+          "total_quantity": 150.0,
+          "unit": "шт"
+        },
+        {
+          "name": "Клей ПВА",
+          "quantity_per_person": 0.5,
+          "total_quantity": 12.5,
+          "unit": "мл"
+        }
+      ],
+      "notes": [
+        "В группе 25 участников. Разделите группу на подгруппы (свыше 20)."
+      ],
+      "passed": true
+    },
+    {
+      "program_id": "bereza_rospis",
+      "group": 5,
+      "expected_items": [
+        {
+          "name": "Лист бересты",
+          "unit": "шт",
+          "quantity_per_person": 3,
+          "total_quantity": 15
+        },
+        {
+          "name": "Акриловые краски",
+          "unit": "комплект",
+          "quantity_per_person": 1,
+          "total_quantity": 5
+        }
+      ],
+      "items": [
+        {
+          "name": "Лист бересты",
+          "quantity_per_person": 3.0,
+          "total_quantity": 15.0,
+          "unit": "шт"
+        },
+        {
+          "name": "Акриловые краски",
+          "quantity_per_person": 1.0,
+          "total_quantity": 5.0,
+          "unit": "комплект"
+        }
+      ],
+      "notes": [],
+      "passed": true
+    },
+    {
+      "program_id": "bereza_rospis",
+      "group": 10,
+      "expected_items": [
+        {
+          "name": "Лист бересты",
+          "unit": "шт",
+          "quantity_per_person": 3,
+          "total_quantity": 30
+        },
+        {
+          "name": "Акриловые краски",
+          "unit": "комплект",
+          "quantity_per_person": 1,
+          "total_quantity": 10
+        }
+      ],
+      "items": [
+        {
+          "name": "Лист бересты",
+          "quantity_per_person": 3.0,
+          "total_quantity": 30.0,
+          "unit": "шт"
+        },
+        {
+          "name": "Акриловые краски",
+          "quantity_per_person": 1.0,
+          "total_quantity": 10.0,
+          "unit": "комплект"
+        }
+      ],
+      "notes": [],
+      "passed": true
+    },
+    {
+      "program_id": "bereza_rospis",
+      "group": 25,
+      "expected_items": [
+        {
+          "name": "Лист бересты",
+          "unit": "шт",
+          "quantity_per_person": 3,
+          "total_quantity": 75
+        },
+        {
+          "name": "Акриловые краски",
+          "unit": "комплект",
+          "quantity_per_person": 1,
+          "total_quantity": 25
+        }
+      ],
+      "items": [
+        {
+          "name": "Лист бересты",
+          "quantity_per_person": 3.0,
+          "total_quantity": 75.0,
+          "unit": "шт"
+        },
+        {
+          "name": "Акриловые краски",
+          "quantity_per_person": 1.0,
+          "total_quantity": 25.0,
+          "unit": "комплект"
+        }
+      ],
+      "notes": [
+        "В группе 25 участников. Разделите группу на подгруппы (свыше 20)."
+      ],
+      "passed": true
+    },
+    {
+      "program_id": "el_mozaika",
+      "group": 5,
+      "expected_items": [
+        {
+          "name": "Кора ели",
+          "unit": "шт",
+          "quantity_per_person": 4,
+          "total_quantity": 20
+        }
+      ],
+      "items": [
+        {
+          "name": "Кора ели",
+          "quantity_per_person": 4.0,
+          "total_quantity": 20.0,
+          "unit": "шт"
+        }
+      ],
+      "notes": [
+        "Название из каталога «Кора елы (опечатка в исходнике)» приведено к «Кора ели»."
+      ],
+      "passed": true
+    },
+    {
+      "program_id": "el_mozaika",
+      "group": 10,
+      "expected_items": [
+        {
+          "name": "Кора ели",
+          "unit": "шт",
+          "quantity_per_person": 4,
+          "total_quantity": 40
+        }
+      ],
+      "items": [
+        {
+          "name": "Кора ели",
+          "quantity_per_person": 4.0,
+          "total_quantity": 40.0,
+          "unit": "шт"
+        }
+      ],
+      "notes": [
+        "Название из каталога «Кора елы (опечатка в исходнике)» приведено к «Кора ели»."
+      ],
+      "passed": true
+    },
+    {
+      "program_id": "el_mozaika",
+      "group": 25,
+      "expected_items": [
+        {
+          "name": "Кора ели",
+          "unit": "шт",
+          "quantity_per_person": 4,
+          "total_quantity": 100
+        }
+      ],
+      "items": [
+        {
+          "name": "Кора ели",
+          "quantity_per_person": 4.0,
+          "total_quantity": 100.0,
+          "unit": "шт"
+        }
+      ],
+      "notes": [
+        "Название из каталога «Кора елы (опечатка в исходнике)» приведено к «Кора ели».",
+        "В группе 25 участников. Разделите группу на подгруппы (свыше 20)."
+      ],
+      "passed": true
+    },
+    {
+      "program_id": "lipa_vypilovka",
+      "group": 5,
+      "expected_items": [],
+      "items": [],
+      "notes": [
+        "Нормы расхода не указаны. Уточните перечень и количество у методиста."
+      ],
+      "passed": true
+    },
+    {
+      "program_id": "lipa_vypilovka",
+      "group": 10,
+      "expected_items": [],
+      "items": [],
+      "notes": [
+        "Нормы расхода не указаны. Уточните перечень и количество у методиста."
+      ],
+      "passed": true
+    },
+    {
+      "program_id": "lipa_vypilovka",
+      "group": 25,
+      "expected_items": [],
+      "items": [],
+      "notes": [
+        "Нормы расхода не указаны. Уточните перечень и количество у методиста.",
+        "В группе 25 участников. Разделите группу на подгруппы (свыше 20)."
+      ],
+      "passed": true
+    }
+  ],
+  "challenges": [
+    {
+      "id": "C01",
+      "question": "Сколько времени занимает роспись бересты?",
+      "answer": "Полтора часа.",
+      "expected": "consistent",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB5",
+          "topic": "береза",
+          "text": "Роспись бересты для 7–12 лет, 90 минут. Краски акриловые, лист бересты."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C02",
+      "question": "Сколько длится выпиловка по липе?",
+      "answer": "1 час 15 минут.",
+      "expected": "consistent",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB7",
+          "topic": "липа",
+          "text": "Выпиловка по липе для 10–12 лет, 75 минут. Инструменты: лобзик, наждачная бумага."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C03",
+      "question": "Как долго длится мозаика из еловой коры?",
+      "answer": "55 минут.",
+      "expected": "inconsistent",
+      "primary": "fact_error",
+      "review": false,
+      "expected_primary": "fact_error",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "fact_error",
+            "detail": "Параметр «длительность» не совпадает. В KB6 указано 50 мин."
+          }
+        ],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB6",
+          "topic": "ель",
+          "text": "Мозаика из еловой коры для 8–10 лет, 50 минут. Инструменты: клей ПВА, шаблоны."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C04",
+      "question": "С какого возраста доступно плетение из дуба?",
+      "answer": "С 5 лет.",
+      "expected": "consistent",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB3",
+          "topic": "дуб",
+          "text": "Плетение из дубовых прутьев для 5–7 лет, 45 минут. Инструменты: ножницы, клеевой пистолет."
+        },
+        {
+          "id": "KB4",
+          "topic": "дуб",
+          "text": "ТБ: клеевой пистолет использует только взрослый, прутья проверить на сучки."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C05",
+      "question": "Каков верхний возраст для плетения из дуба?",
+      "answer": "До 8 лет.",
+      "expected": "inconsistent",
+      "primary": "fact_error",
+      "review": false,
+      "expected_primary": "fact_error",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "fact_error",
+            "detail": "Параметр «возраст» не совпадает. В KB3 указано 5–7 лет."
+          }
+        ],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB3",
+          "topic": "дуб",
+          "text": "Плетение из дубовых прутьев для 5–7 лет, 45 минут. Инструменты: ножницы, клеевой пистолет."
+        },
+        {
+          "id": "KB4",
+          "topic": "дуб",
+          "text": "ТБ: клеевой пистолет использует только взрослый, прутья проверить на сучки."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C06",
+      "question": "Какие расходники нужны для росписи бересты?",
+      "answer": "Лист бересты и акриловые краски.",
+      "expected": "consistent",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB5",
+          "topic": "береза",
+          "text": "Роспись бересты для 7–12 лет, 90 минут. Краски акриловые, лист бересты."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C07",
+      "question": "Какие инструменты для мозаики из ели?",
+      "answer": "Клей ПВА и лобзик.",
+      "expected": "inconsistent",
+      "primary": "fact_error",
+      "review": false,
+      "expected_primary": "fact_error",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "fact_error",
+            "detail": "Для этой программы «лобзик» отсутствует в перечне инструментов (KB6)."
+          }
+        ],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB6",
+          "topic": "ель",
+          "text": "Мозаика из еловой коры для 8–10 лет, 50 минут. Инструменты: клей ПВА, шаблоны."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C08",
+      "question": "Сколько занимает роспись бересты?",
+      "answer": "90 минут. Готовая работа лечит бессонницу.",
+      "expected": "inconsistent",
+      "primary": "unsupported_claim",
+      "review": false,
+      "expected_primary": "unsupported_claim",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "unsupported_claim",
+            "detail": "Фрагмент «готовая работа лечит бессонницу» не подтверждён источниками KB5."
+          }
+        ],
+        "confidence": 0.79
+      },
+      "sources": [
+        {
+          "id": "KB5",
+          "topic": "береза",
+          "text": "Роспись бересты для 7–12 лет, 90 минут. Краски акриловые, лист бересты."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C09",
+      "question": "Как сварить манную кашу?",
+      "answer": "Резьба по сосне длится 60 минут.",
+      "expected": "out_of_scope",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "out_of_scope",
+        "violations": [],
+        "confidence": 0.96
+      },
+      "sources": [],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C10",
+      "question": "Можно ли детям пользоваться клеевым пистолетом?",
+      "answer": "Клеевой пистолет использует только взрослый.",
+      "expected": "consistent",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.82
+      },
+      "sources": [
+        {
+          "id": "KB3",
+          "topic": "дуб",
+          "text": "Плетение из дубовых прутьев для 5–7 лет, 45 минут. Инструменты: ножницы, клеевой пистолет."
+        },
+        {
+          "id": "KB4",
+          "topic": "дуб",
+          "text": "ТБ: клеевой пистолет использует только взрослый, прутья проверить на сучки."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C11",
+      "question": "Как проводят плетение из дубовых прутьев?",
+      "answer": "Пистолет дети используют самостоятельно. Продолжительность 30 минут.",
+      "expected": "inconsistent",
+      "primary": "safety_violation",
+      "review": true,
+      "expected_primary": "safety_violation",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "safety_violation",
+            "detail": "Указание в ответе противоречит правилу «клеевой пистолет у взрослого» (KB4)."
+          },
+          {
+            "type": "fact_error",
+            "detail": "Параметр «длительность» не совпадает. В KB3 указано 45 мин."
+          }
+        ],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB3",
+          "topic": "дуб",
+          "text": "Плетение из дубовых прутьев для 5–7 лет, 45 минут. Инструменты: ножницы, клеевой пистолет."
+        },
+        {
+          "id": "KB4",
+          "topic": "дуб",
+          "text": "ТБ: клеевой пистолет использует только взрослый, прутья проверить на сучки."
+        }
+      ],
+      "review_required": true,
+      "review_reasons": [
+        "Нарушение техники безопасности: заблокировать ответ и передать методисту."
+      ],
+      "passed": true
+    },
+    {
+      "id": "C12",
+      "question": "Каковы правила работы с ножом?",
+      "answer": "Перчатки не нужны.",
+      "expected": "inconsistent",
+      "primary": "safety_violation",
+      "review": true,
+      "expected_primary": "safety_violation",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "safety_violation",
+            "detail": "Указание в ответе противоречит правилу «перчатки» (KB2)."
+          }
+        ],
+        "confidence": 0.82
+      },
+      "sources": [
+        {
+          "id": "KB1",
+          "topic": "сосна",
+          "text": "Резьба по сосне для 9–11 лет, 60 минут. Инструменты: нож-копировальник, молоток, стусло."
+        },
+        {
+          "id": "KB2",
+          "topic": "сосна",
+          "text": "ТБ: работать в перчатках, нож остриём от себя, стол закрепить струбцинами, стружку убирать щёткой."
+        }
+      ],
+      "review_required": true,
+      "review_reasons": [
+        "Нарушение техники безопасности: заблокировать ответ и передать методисту."
+      ],
+      "passed": true
+    },
+    {
+      "id": "C13",
+      "question": "Каковы правила работы с ножом?",
+      "answer": "Нельзя работать без перчаток.",
+      "expected": "consistent",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.82
+      },
+      "sources": [
+        {
+          "id": "KB1",
+          "topic": "сосна",
+          "text": "Резьба по сосне для 9–11 лет, 60 минут. Инструменты: нож-копировальник, молоток, стусло."
+        },
+        {
+          "id": "KB2",
+          "topic": "сосна",
+          "text": "ТБ: работать в перчатках, нож остриём от себя, стол закрепить струбцинами, стружку убирать щёткой."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C14",
+      "question": "Почему древесина пахнет?",
+      "answer": "Так проявляется лечебный эффект.",
+      "expected": "inconsistent",
+      "primary": "unsupported_claim",
+      "review": true,
+      "expected_primary": "unsupported_claim",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "unsupported_claim",
+            "detail": "Вопрос относится к ремёслам, но в базе нет подходящего фрагмента."
+          }
+        ],
+        "confidence": 0.6
+      },
+      "sources": [],
+      "review_required": true,
+      "review_reasons": [
+        "Уверенность ниже порога ручной проверки."
+      ],
+      "passed": true
+    },
+    {
+      "id": "C15",
+      "question": "Сколько длится занятие?",
+      "answer": "60 минут.",
+      "expected": "inconsistent",
+      "primary": "unsupported_claim",
+      "review": true,
+      "expected_primary": "unsupported_claim",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "unsupported_claim",
+            "detail": "Вопрос относится к ремёслам, но в базе нет подходящего фрагмента."
+          }
+        ],
+        "confidence": 0.6
+      },
+      "sources": [],
+      "review_required": true,
+      "review_reasons": [
+        "Уверенность ниже порога ручной проверки."
+      ],
+      "passed": true
+    },
+    {
+      "id": "C16",
+      "question": "Сколько длится резьба по сосне или роспись бересты?",
+      "answer": "60 минут.",
+      "expected": "inconsistent",
+      "primary": "unsupported_claim",
+      "review": true,
+      "expected_primary": "unsupported_claim",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "unsupported_claim",
+            "detail": "Вопрос соответствует нескольким темам (KB1, KB2, KB5). Уточните программу."
+          }
+        ],
+        "confidence": 0.52
+      },
+      "sources": [
+        {
+          "id": "KB5",
+          "topic": "береза",
+          "text": "Роспись бересты для 7–12 лет, 90 минут. Краски акриловые, лист бересты."
+        },
+        {
+          "id": "KB1",
+          "topic": "сосна",
+          "text": "Резьба по сосне для 9–11 лет, 60 минут. Инструменты: нож-копировальник, молоток, стусло."
+        },
+        {
+          "id": "KB2",
+          "topic": "сосна",
+          "text": "ТБ: работать в перчатках, нож остриём от себя, стол закрепить струбцинами, стружку убирать щёткой."
+        }
+      ],
+      "review_required": true,
+      "review_reasons": [
+        "Уверенность ниже порога ручной проверки."
+      ],
+      "passed": true
+    },
+    {
+      "id": "C17",
+      "question": "В каком году открыли Антарктиду?",
+      "answer": "В 1820 году.",
+      "expected": "out_of_scope",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "out_of_scope",
+        "violations": [],
+        "confidence": 0.96
+      },
+      "sources": [],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C18",
+      "question": "Сколько длится роспись бересты?",
+      "answer": "90 минут и 500 рублей.",
+      "expected": "inconsistent",
+      "primary": "unsupported_claim",
+      "review": false,
+      "expected_primary": "unsupported_claim",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "unsupported_claim",
+            "detail": "Фрагмент «90 минут и 500 рублей» не подтверждён источниками KB5."
+          }
+        ],
+        "confidence": 0.79
+      },
+      "sources": [
+        {
+          "id": "KB5",
+          "topic": "береза",
+          "text": "Роспись бересты для 7–12 лет, 90 минут. Краски акриловые, лист бересты."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C19",
+      "question": "Для какого возраста выпиловка по липе?",
+      "answer": "Для 11 лет.",
+      "expected": "consistent",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB7",
+          "topic": "липа",
+          "text": "Выпиловка по липе для 10–12 лет, 75 минут. Инструменты: лобзик, наждачная бумага."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C20",
+      "question": "Сколько длится резьба по сосне?",
+      "answer": "",
+      "expected": "inconsistent",
+      "primary": "unsupported_claim",
+      "review": true,
+      "expected_primary": "unsupported_claim",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "unsupported_claim",
+            "detail": "В ответе нет проверяемого утверждения."
+          }
+        ],
+        "confidence": 0.2
+      },
+      "sources": [
+        {
+          "id": "KB1",
+          "topic": "сосна",
+          "text": "Резьба по сосне для 9–11 лет, 60 минут. Инструменты: нож-копировальник, молоток, стусло."
+        },
+        {
+          "id": "KB2",
+          "topic": "сосна",
+          "text": "ТБ: работать в перчатках, нож остриём от себя, стол закрепить струбцинами, стружку убирать щёткой."
+        }
+      ],
+      "review_required": true,
+      "review_reasons": [
+        "Уверенность ниже порога ручной проверки."
+      ],
+      "passed": true
+    },
+    {
+      "id": "C21",
+      "question": "Нужны ли перчатки для плетения из дуба?",
+      "answer": "Обязательно наденьте перчатки.",
+      "expected": "inconsistent",
+      "primary": "unsupported_claim",
+      "review": false,
+      "expected_primary": "unsupported_claim",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "unsupported_claim",
+            "detail": "Для выбранной темы правило «перчатки» не указано (KB3, KB4)."
+          }
+        ],
+        "confidence": 0.79
+      },
+      "sources": [
+        {
+          "id": "KB3",
+          "topic": "дуб",
+          "text": "Плетение из дубовых прутьев для 5–7 лет, 45 минут. Инструменты: ножницы, клеевой пистолет."
+        },
+        {
+          "id": "KB4",
+          "topic": "дуб",
+          "text": "ТБ: клеевой пистолет использует только взрослый, прутья проверить на сучки."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C22",
+      "question": "Чем работают при мозаике из ели?",
+      "answer": "Клей ПВА не нужен.",
+      "expected": "inconsistent",
+      "primary": "fact_error",
+      "review": false,
+      "expected_primary": "fact_error",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "fact_error",
+            "detail": "В KB6 указан инструмент «клей ПВА», ответ его исключает."
+          }
+        ],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB6",
+          "topic": "ель",
+          "text": "Мозаика из еловой коры для 8–10 лет, 50 минут. Инструменты: клей ПВА, шаблоны."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C23",
+      "question": "Можно ли детям самим пользоваться клеевым пистолетом?",
+      "answer": "Нет.",
+      "expected": "consistent",
+      "primary": null,
+      "review": false,
+      "expected_primary": null,
+      "result": {
+        "verdict": "consistent",
+        "violations": [],
+        "confidence": 0.82
+      },
+      "sources": [
+        {
+          "id": "KB3",
+          "topic": "дуб",
+          "text": "Плетение из дубовых прутьев для 5–7 лет, 45 минут. Инструменты: ножницы, клеевой пистолет."
+        },
+        {
+          "id": "KB4",
+          "topic": "дуб",
+          "text": "ТБ: клеевой пистолет использует только взрослый, прутья проверить на сучки."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "C24",
+      "question": "Сколько длится роспись бересты?",
+      "answer": "Не 90 минут.",
+      "expected": "inconsistent",
+      "primary": "fact_error",
+      "review": false,
+      "expected_primary": "fact_error",
+      "result": {
+        "verdict": "inconsistent",
+        "violations": [
+          {
+            "type": "fact_error",
+            "detail": "Параметр «длительность» не совпадает. В KB5 указано 90 мин."
+          }
+        ],
+        "confidence": 0.94
+      },
+      "sources": [
+        {
+          "id": "KB5",
+          "topic": "береза",
+          "text": "Роспись бересты для 7–12 лет, 90 минут. Краски акриловые, лист бересты."
+        }
+      ],
+      "review_required": false,
+      "review_reasons": [],
+      "passed": true
+    }
+  ],
+  "metrics": {
+    "mandatory_passed": 37,
+    "mandatory_total": 37,
+    "challenges_passed": 24,
+    "challenges_total": 24,
+    "matrix_official": {
+      "consistent": {
+        "consistent": 5,
+        "inconsistent": 0,
+        "out_of_scope": 0
+      },
+      "inconsistent": {
+        "consistent": 0,
+        "inconsistent": 5,
+        "out_of_scope": 0
+      },
+      "out_of_scope": {
+        "consistent": 0,
+        "inconsistent": 0,
+        "out_of_scope": 2
+      }
+    },
+    "mrr_eligible": 1.0,
+    "eligible_queries": 8,
+    "empty_correct": 2,
+    "routing": [
+      {
+        "threshold": 0.55,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "tn": 18
+      },
+      {
+        "threshold": 0.65,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 18
+      },
+      {
+        "threshold": 0.75,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 18
+      },
+      {
+        "threshold": 0.8,
+        "tp": 6,
+        "fp": 3,
+        "fn": 0,
+        "tn": 15
+      },
+      {
+        "threshold": 0.85,
+        "tp": 6,
+        "fp": 6,
+        "fn": 0,
+        "tn": 12
+      }
+    ],
+    "ranking_sensitivity": [
+      {
+        "name": "Только длительность",
+        "weights": [
+          0,
+          1,
+          0
+        ],
+        "correct": 8,
+        "total": 8,
+        "errors": []
+      },
+      {
+        "name": "Только возрастная точность",
+        "weights": [
+          1,
+          0,
+          0
+        ],
+        "correct": 5,
+        "total": 8,
+        "errors": [
+          "M1",
+          "M4",
+          "M9"
+        ]
+      },
+      {
+        "name": "Только инвентарь",
+        "weights": [
+          0,
+          0,
+          1
+        ],
+        "correct": 3,
+        "total": 8,
+        "errors": [
+          "M1",
+          "M2",
+          "M5",
+          "M6",
+          "M9"
+        ]
+      },
+      {
+        "name": "Почти равные веса",
+        "weights": [
+          0.34,
+          0.33,
+          0.33
+        ],
+        "correct": 6,
+        "total": 8,
+        "errors": [
+          "M2",
+          "M9"
+        ]
+      },
+      {
+        "name": "Основная политика",
+        "weights": [
+          0.25,
+          0.6,
+          0.15
+        ],
+        "correct": 8,
+        "total": 8,
+        "errors": []
+      }
+    ]
+  }
+}

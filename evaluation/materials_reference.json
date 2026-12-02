@@ -1,0 +1,81 @@
+{
+  "sosna_rezb": [
+    {
+      "name": "Заготовка из сосны",
+      "quantity_per_person": 2,
+      "unit": "шт",
+      "totals": [
+        10,
+        20,
+        50
+      ]
+    },
+    {
+      "name": "Стружка (расход)",
+      "quantity_per_person": 1,
+      "unit": "кг",
+      "totals": [
+        5,
+        10,
+        25
+      ]
+    }
+  ],
+  "dub_pletenie": [
+    {
+      "name": "Дубовые прутья",
+      "quantity_per_person": 6,
+      "unit": "шт",
+      "totals": [
+        30,
+        60,
+        150
+      ]
+    },
+    {
+      "name": "Клей ПВА",
+      "quantity_per_person": 0.5,
+      "unit": "мл",
+      "totals": [
+        2.5,
+        5,
+        12.5
+      ]
+    }
+  ],
+  "bereza_rospis": [
+    {
+      "name": "Лист бересты",
+      "quantity_per_person": 3,
+      "unit": "шт",
+      "totals": [
+        15,
+        30,
+        75
+      ]
+    },
+    {
+      "name": "Акриловые краски",
+      "quantity_per_person": 1,
+      "unit": "комплект",
+      "totals": [
+        5,
+        10,
+        25
+      ]
+    }
+  ],
+  "el_mozaika": [
+    {
+      "name": "Кора ели",
+      "quantity_per_person": 4,
+      "unit": "шт",
+      "totals": [
+        20,
+        40,
+        100
+      ]
+    }
+  ],
+  "lipa_vypilovka": []
+}

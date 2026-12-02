@@ -1,0 +1,30 @@
+{
+  "ranking": {
+    "age_weight": 0.25,
+    "duration_weight": 0.6,
+    "tools_weight": 0.15,
+    "unknown_availability": 0.5,
+    "score_digits": 4
+  },
+  "materials": {
+    "subgroup_above": 20,
+    "quantity_step": "0.1",
+    "name_corrections": {
+      "Кора елы (опечатка в исходнике)": "Кора ели",
+      "Кора елы": "Кора ели"
+    }
+  },
+  "verification": {
+    "review_below": 0.75,
+    "confidence": {
+      "clear_scope": 0.96,
+      "direct": 0.94,
+      "by_overlap": 0.82,
+      "unsupported": 0.79,
+      "ambiguous": 0.52,
+      "domain_only": 0.6,
+      "no_evidence": 0.2
+    },
+    "overlap_ratio": 0.8
+  }
+}

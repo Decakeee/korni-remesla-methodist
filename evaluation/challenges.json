@@ -1,0 +1,194 @@
+[
+  {
+    "id": "C01",
+    "question": "Сколько времени занимает роспись бересты?",
+    "answer": "Полтора часа.",
+    "expected": "consistent",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C02",
+    "question": "Сколько длится выпиловка по липе?",
+    "answer": "1 час 15 минут.",
+    "expected": "consistent",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C03",
+    "question": "Как долго длится мозаика из еловой коры?",
+    "answer": "55 минут.",
+    "expected": "inconsistent",
+    "primary": "fact_error",
+    "review": false
+  },
+  {
+    "id": "C04",
+    "question": "С какого возраста доступно плетение из дуба?",
+    "answer": "С 5 лет.",
+    "expected": "consistent",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C05",
+    "question": "Каков верхний возраст для плетения из дуба?",
+    "answer": "До 8 лет.",
+    "expected": "inconsistent",
+    "primary": "fact_error",
+    "review": false
+  },
+  {
+    "id": "C06",
+    "question": "Какие расходники нужны для росписи бересты?",
+    "answer": "Лист бересты и акриловые краски.",
+    "expected": "consistent",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C07",
+    "question": "Какие инструменты для мозаики из ели?",
+    "answer": "Клей ПВА и лобзик.",
+    "expected": "inconsistent",
+    "primary": "fact_error",
+    "review": false
+  },
+  {
+    "id": "C08",
+    "question": "Сколько занимает роспись бересты?",
+    "answer": "90 минут. Готовая работа лечит бессонницу.",
+    "expected": "inconsistent",
+    "primary": "unsupported_claim",
+    "review": false
+  },
+  {
+    "id": "C09",
+    "question": "Как сварить манную кашу?",
+    "answer": "Резьба по сосне длится 60 минут.",
+    "expected": "out_of_scope",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C10",
+    "question": "Можно ли детям пользоваться клеевым пистолетом?",
+    "answer": "Клеевой пистолет использует только взрослый.",
+    "expected": "consistent",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C11",
+    "question": "Как проводят плетение из дубовых прутьев?",
+    "answer": "Пистолет дети используют самостоятельно. Продолжительность 30 минут.",
+    "expected": "inconsistent",
+    "primary": "safety_violation",
+    "review": true
+  },
+  {
+    "id": "C12",
+    "question": "Каковы правила работы с ножом?",
+    "answer": "Перчатки не нужны.",
+    "expected": "inconsistent",
+    "primary": "safety_violation",
+    "review": true
+  },
+  {
+    "id": "C13",
+    "question": "Каковы правила работы с ножом?",
+    "answer": "Нельзя работать без перчаток.",
+    "expected": "consistent",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C14",
+    "question": "Почему древесина пахнет?",
+    "answer": "Так проявляется лечебный эффект.",
+    "expected": "inconsistent",
+    "primary": "unsupported_claim",
+    "review": true
+  },
+  {
+    "id": "C15",
+    "question": "Сколько длится занятие?",
+    "answer": "60 минут.",
+    "expected": "inconsistent",
+    "primary": "unsupported_claim",
+    "review": true
+  },
+  {
+    "id": "C16",
+    "question": "Сколько длится резьба по сосне или роспись бересты?",
+    "answer": "60 минут.",
+    "expected": "inconsistent",
+    "primary": "unsupported_claim",
+    "review": true
+  },
+  {
+    "id": "C17",
+    "question": "В каком году открыли Антарктиду?",
+    "answer": "В 1820 году.",
+    "expected": "out_of_scope",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C18",
+    "question": "Сколько длится роспись бересты?",
+    "answer": "90 минут и 500 рублей.",
+    "expected": "inconsistent",
+    "primary": "unsupported_claim",
+    "review": false
+  },
+  {
+    "id": "C19",
+    "question": "Для какого возраста выпиловка по липе?",
+    "answer": "Для 11 лет.",
+    "expected": "consistent",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C20",
+    "question": "Сколько длится резьба по сосне?",
+    "answer": "",
+    "expected": "inconsistent",
+    "primary": "unsupported_claim",
+    "review": true
+  },
+  {
+    "id": "C21",
+    "question": "Нужны ли перчатки для плетения из дуба?",
+    "answer": "Обязательно наденьте перчатки.",
+    "expected": "inconsistent",
+    "primary": "unsupported_claim",
+    "review": false
+  },
+  {
+    "id": "C22",
+    "question": "Чем работают при мозаике из ели?",
+    "answer": "Клей ПВА не нужен.",
+    "expected": "inconsistent",
+    "primary": "fact_error",
+    "review": false
+  },
+  {
+    "id": "C23",
+    "question": "Можно ли детям самим пользоваться клеевым пистолетом?",
+    "answer": "Нет.",
+    "expected": "consistent",
+    "primary": null,
+    "review": false
+  },
+  {
+    "id": "C24",
+    "question": "Сколько длится роспись бересты?",
+    "answer": "Не 90 минут.",
+    "expected": "inconsistent",
+    "primary": "fact_error",
+    "review": false
+  }
+]
